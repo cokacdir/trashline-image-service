@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>하찮은 선 변환기</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="hero">
+        <p class="eyebrow">Codex + imagegen</p>
+        <h1>세상에서 제일 하찮은 선으로 바꿔드립니다</h1>
+        <p class="desc">
+          이미지를 올리면 배경은 흰색, 그림판 마우스 낙서 같은 개발새발 픽셀 느낌으로 변환합니다.
+        </p>
+      </section>
+
+      <section class="card">
+        <div class="style-box">
+          <p class="style-title">변환 스타일 선택</p>
+          <label class="style-option">
+            <input type="radio" name="style" value="trashline" checked />
+            <span>
+              <strong>개발새발 하찮은 선</strong>
+              그림판에서 마우스로 그린 듯한 흰 배경의 픽셀급 하찮음
+            </span>
+          </label>
+          <label class="style-option">
+            <input type="radio" name="style" value="toddlerCrayon" />
+            <span>
+              <strong>세네살 아기 크레파스</strong>
+              뭘 그린 건지 알듯말듯, 엉뚱하고 못 그린 유아 그림체
+            </span>
+          </label>
+        </div>
+
+        <label class="drop" id="dropZone">
+          <input id="fileInput" type="file" accept="image/*" />
+          <span>이미지를 클릭해서 선택하거나 여기에 드롭하세요</span>
+        </label>
+
+        <div class="preview-grid">
+          <figure>
+            <figcaption>원본</figcaption>
+            <img id="inputPreview" alt="원본 미리보기" />
+          </figure>
+          <figure>
+            <figcaption>결과</figcaption>
+            <img id="outputPreview" alt="결과 이미지" />
+          </figure>
+        </div>
+
+        <button id="convertBtn" disabled>하찮게 변환하기</button>
+        <p id="status" class="status">이미지를 선택해주세요.</p>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
